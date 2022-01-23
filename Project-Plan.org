@@ -1,0 +1,10 @@
+* Project Plan
+** Develop Basic Modules:
+1. Functions:
+ * User data input
+ * Secure the password
+ * Store the user details and the secured password in a database file.
+ * Store more passwords( add new records)
+ * Edit/update a password
+ * 
+
