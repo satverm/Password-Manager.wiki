@@ -6,5 +6,20 @@
  * Store the user details and the secured password in a database file.
  * Store more passwords( add new records)
  * Edit/update a password
- * 
+ * Delete a password(record)
+ * Print the records
+ * Select any record based on the database ID
+ * Retrieve the passwords.
+2. User Interface:
+ * Add the login module
+ * Create a new user(admin) and store the pass-phrase and password for the admin in the database file.
+ * Login the user to do all the tasks of password management.
+ * Exit form the program.
+** Advanced Development:
+1. GUI for the user interaction:
+ * All UI functions using a GUI.
+2. Multiple users:
+ * Create multiple users by having a table of users in the same database file.
+ * Create option to have more than one user to create the passwords which can be retrieved  only by entering of passphrases by all users.
+  - here the passphrase by multiple users would be combined and then hashed to further hash the passwords thus the passwords could be retrieved only when all the users enter their passphrases. This is akin to multi-user authentication.
 
