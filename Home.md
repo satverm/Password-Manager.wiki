@@ -6,5 +6,5 @@ Welcome to the Password-Manager wiki!
  - Change the directory to Password-Manager/
  - run the pw_secure.py which is a python file.
  - When running for the first time, chose the option to create a new database file where all the passwords would be store(after securing).
-## [Project Plan](Project Plan)
+## [Project Plan](https://github.com/satverm/Password-Manager/wiki/Project-Plan)
 ## Feedback 
