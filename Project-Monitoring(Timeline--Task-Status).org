@@ -1,3 +1,4 @@
 * Project Monitoring
 | Major Module| Sub-Modules |Function| Started | Under-Progress | Issues | Completed | Remarks |
 | Basic functions | sec_pw | Secure the password | Yes | | | Yes | |
+|Basic functions| ret_pw | find the passsword | Yes | Yes | | No | The code to find the password with just few hashes is under progress |
